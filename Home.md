@@ -12,7 +12,7 @@ To use the artdaq_mfextensions package, follow the following steps:
           buildtool
 3.  Clone the mf-extensions-git repository into your artdaq-demo-base
     directory and build the package:
-          git clone http://cdcvs.fnal.gov/projects/mf-extensions-git artdaq-mfextensions
+          git clone https://github.com/art-daq/artdaq_mfextensions.git artdaq-mfextensions
           mkdir build_mfextensions
           source setupARTDAQDEMO
           cd ../build_mfextensions
